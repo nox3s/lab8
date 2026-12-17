@@ -1,4 +1,4 @@
-#pragma once
+#pragma once //защита от повоторного включения заголовочного файла
 #include <vector>
 
 int search(int find, std::vector<int> array);

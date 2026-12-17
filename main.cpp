@@ -16,7 +16,7 @@ int main() {
     SetConsoleCP(CP_UTF8); //для корректной работы с русскими буквами в консоли
     SetConsoleOutputCP(CP_UTF8);
 
-    vector<int> array = {43, 543, 108, 67, 444};
+    vector<int> array = {73, 503, 108, 67, 444};
 
     cout << "Исходный массив: ";
     printArray(array);
